@@ -1,0 +1,50 @@
+  .centro {
+      text-align: center;
+      background-color: aquamarine;
+  }
+
+  .columna {
+      columns: 3;
+  }
+
+  .extra {
+      justify-content: center;
+      gap: 200px;
+      display: flex;
+  }
+
+  footer {
+      background-color: aliceblue;
+      border: 5px cornflowerblue double;
+      padding: 15px;
+      font-size: larger;
+      margin: 20px;
+    }
+
+  .margen {
+      margin-top: 0;
+  }
+
+  .efp7 {
+      width: 200px;
+      height: 80px;
+  }
+
+  .imagenD {
+      width: 300px;
+      height: 180px;
+      margin: 5px;
+  }
+
+  header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 200px;
+      font-size: 30px;
+      margin: 20px;
+      border: 5px black solid;
+      padding: 8px;
+      justify-content: center;
+      gap: 140px;
+  }

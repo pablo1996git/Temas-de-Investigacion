@@ -1,0 +1,28 @@
+.tamañoletra {
+    font-size: large;
+}
+
+.aliniadocentrotexto {
+    text-align: center;
+}
+
+.flotanteizquierda {
+    float: left
+}
+
+.flotantederecha {
+    float: right
+}
+
+.colu2 {
+    columns: 2;
+    column-gap: 20px;
+}
+
+.borde {
+    border: 10px blue dotted;
+}
+
+.borde1 {
+    border: 10px red dashed;
+}

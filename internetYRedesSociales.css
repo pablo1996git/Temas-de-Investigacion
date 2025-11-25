@@ -1,0 +1,24 @@
+.tamañoletra {
+    font-size: large;
+}
+
+.aliniadocentrotexto {
+    text-align: center;
+}
+
+.flotanteizquierda {
+    float: left
+}
+
+.flotantederecha {
+    float: right
+}
+
+.colu2 {
+    columns: 2;
+    column-gap: 20px;
+}
+
+.margen {
+    margin-left: 220px;
+}

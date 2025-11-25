@@ -1,0 +1,15 @@
+.tamañoletra {
+    font-size: large;
+}
+
+.aliniadocentrotexto {
+    text-align: center;
+}
+
+.flotanteizquierda {
+    float: left
+}
+
+.flotantederecha {
+    float: right
+}
